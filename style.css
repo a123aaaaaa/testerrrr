@@ -1,0 +1,16 @@
+body{
+  background:#0f0f0f;
+  color:white;
+  font-family:Arial;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+video{
+  width:300px;
+  border-radius:15px;
+  margin-top:20px;
+}
